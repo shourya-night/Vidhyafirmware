@@ -1,0 +1,20 @@
+#ifndef STATION_STATE_H
+#define STATION_STATE_H
+
+enum class OperationMode {
+  ISSUE,
+  RETURN_BOOK
+};
+
+enum class StationState {
+  BOOT,
+  CONNECTING_WIFI,
+  WAITING_FOR_MODE,
+  WAITING_FOR_STUDENT,
+  WAITING_FOR_BOOK,
+  SENDING_REQUEST,
+  SHOWING_SUCCESS,
+  SHOWING_ERROR
+};
+
+#endif
